@@ -79,9 +79,9 @@ export function NoteEditor({ initialContent, onChange }: NoteEditorProps) {
 
   if (!editor) {
     return (
-      <div className="rounded-xl border border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-900">
-        <div className="h-11 border-b border-neutral-200 bg-neutral-50/70 dark:border-neutral-800 dark:bg-neutral-900/50" />
-        <div className="min-h-[380px] p-5 text-sm text-neutral-400">
+      <div className="rounded-xl border border-neutral-200 bg-white dark:border-slate-800 dark:bg-[#181b22]">
+        <div className="h-11 border-b border-neutral-200 bg-neutral-50/70 dark:border-slate-800 dark:bg-[#14171d]" />
+        <div className="min-h-[380px] p-5 text-sm text-neutral-400 dark:text-slate-500">
           Loading editor...
         </div>
       </div>
@@ -89,8 +89,8 @@ export function NoteEditor({ initialContent, onChange }: NoteEditorProps) {
   }
 
   return (
-    <div className="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-xs dark:border-neutral-800 dark:bg-neutral-900">
-      <div className="flex flex-wrap items-center gap-1 border-b border-neutral-200 bg-neutral-50/70 px-3 py-2 dark:border-neutral-800 dark:bg-neutral-900/50">
+    <div className="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-xs dark:border-slate-800 dark:bg-[#181b22]">
+      <div className="flex flex-wrap items-center gap-1 border-b border-neutral-200 bg-neutral-50/70 px-3 py-2 dark:border-slate-800 dark:bg-[#14171d]">
         <ToolbarButton
           onClick={() => editor.chain().focus().toggleBold().run()}
           active={editor.isActive("bold")}

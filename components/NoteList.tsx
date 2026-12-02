@@ -27,14 +27,14 @@ function formatDate(isoString: string): string {
 export function NoteList({ notes }: NoteListProps) {
   if (notes.length === 0) {
     return (
-      <div className="rounded-xl border border-dashed border-neutral-300 bg-white p-12 text-center dark:border-neutral-800 dark:bg-neutral-900/50">
-        <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-neutral-100 text-neutral-500 dark:bg-neutral-800 dark:text-neutral-400">
+      <div className="rounded-xl border border-dashed border-neutral-300 bg-white p-12 text-center dark:border-slate-700/80 dark:bg-[#181b22]/60">
+        <div className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-neutral-100 text-neutral-500 dark:bg-slate-800 dark:text-slate-400">
           <FileText className="h-5 w-5" />
         </div>
-        <h2 className="text-base font-medium text-neutral-900 dark:text-neutral-100">
+        <h2 className="text-base font-medium text-neutral-900 dark:text-slate-100">
           No notes yet
         </h2>
-        <p className="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
+        <p className="mt-1 text-sm text-neutral-500 dark:text-slate-400">
           Create your first note to start writing.
         </p>
       </div>
@@ -47,18 +47,18 @@ export function NoteList({ notes }: NoteListProps) {
         <Link
           key={note.id}
           href={`/notes/${note.id}`}
-          className="group flex flex-col justify-between rounded-xl border border-neutral-200/80 bg-white p-5 shadow-xs transition-all hover:border-neutral-300 hover:shadow-sm dark:border-neutral-800 dark:bg-neutral-900 dark:hover:border-neutral-700"
+          className="group flex flex-col justify-between rounded-xl border border-neutral-200/80 bg-white p-5 shadow-xs transition-all hover:border-neutral-300 hover:shadow-sm dark:border-slate-800 dark:bg-[#181b22] dark:hover:border-slate-700"
         >
           <div>
             <div className="flex items-start justify-between gap-2">
-              <h3 className="line-clamp-2 font-semibold text-neutral-900 group-hover:text-neutral-700 dark:text-neutral-100 dark:group-hover:text-neutral-300">
+              <h3 className="line-clamp-2 font-semibold text-neutral-900 group-hover:text-neutral-700 dark:text-slate-100 dark:group-hover:text-white">
                 {note.title || "Untitled note"}
               </h3>
             </div>
           </div>
 
-          <div className="mt-4 flex items-center justify-between gap-2 pt-3 border-t border-neutral-100 dark:border-neutral-800/80">
-            <span className="text-xs text-neutral-500 dark:text-neutral-400">
+          <div className="mt-4 flex items-center justify-between gap-2 pt-3 border-t border-neutral-100 dark:border-slate-800/80">
+            <span className="text-xs text-neutral-500 dark:text-slate-400">
               {formatDate(note.updatedAt)}
             </span>
             {note.isPublic ? (
@@ -67,7 +67,7 @@ export function NoteList({ notes }: NoteListProps) {
                 Public
               </span>
             ) : (
-              <span className="inline-flex items-center gap-1 rounded-full bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-600 dark:bg-neutral-800 dark:text-neutral-400">
+              <span className="inline-flex items-center gap-1 rounded-full bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-600 dark:bg-slate-800 dark:text-slate-400">
                 <Lock className="h-3 w-3" />
                 Private
               </span>

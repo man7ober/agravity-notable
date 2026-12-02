@@ -48,7 +48,7 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
             className={`pointer-events-auto flex items-center gap-2.5 rounded-lg border px-4 py-3 text-sm shadow-lg transition-all ${
               toast.type === "error"
                 ? "border-red-200 bg-red-50 text-red-900 dark:border-red-900/50 dark:bg-red-950 dark:text-red-100"
-                : "border-neutral-200 bg-white text-neutral-900 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-100"
+                : "border-neutral-200 bg-white text-neutral-900 dark:border-slate-800 dark:bg-[#181b22] dark:text-slate-100"
             }`}
           >
             {toast.type === "error" ? (

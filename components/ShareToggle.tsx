@@ -81,7 +81,7 @@ export function ShareToggle({
         className={`inline-flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm font-medium transition-colors disabled:opacity-50 ${
           isPublic
             ? "border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-300 dark:hover:bg-emerald-950"
-            : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:bg-neutral-800"
+            : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50 dark:border-slate-700/80 dark:bg-[#181b22] dark:text-slate-200 dark:hover:bg-slate-800"
         }`}
       >
         {isPublic ? (
@@ -95,7 +95,7 @@ export function ShareToggle({
       </button>
 
       {isPublic && publicSlug && (
-        <div className="flex items-center gap-1 rounded-lg border border-neutral-200 bg-white px-2.5 py-1 text-xs dark:border-neutral-800 dark:bg-neutral-900">
+        <div className="flex items-center gap-1 rounded-lg border border-neutral-200 bg-white px-2.5 py-1 text-xs dark:border-slate-700/80 dark:bg-[#181b22]">
           <span className="max-w-[180px] truncate font-mono text-neutral-600 dark:text-neutral-400">
             /p/{publicSlug}
           </span>

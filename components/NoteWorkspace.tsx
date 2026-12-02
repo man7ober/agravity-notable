@@ -149,7 +149,7 @@ export function NoteWorkspace({ note }: NoteWorkspaceProps) {
             type="button"
             onClick={() => void persistChanges(true)}
             disabled={saveState === "saving"}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-50 disabled:opacity-50 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:hover:bg-neutral-800"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-sm font-medium text-neutral-700 transition-colors hover:bg-neutral-50 disabled:opacity-50 dark:border-slate-700/80 dark:bg-[#181b22] dark:text-slate-200 dark:hover:bg-slate-800"
           >
             <Save className="h-4 w-4" />
             <span>Save</span>

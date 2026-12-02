@@ -49,7 +49,7 @@ export default function RegisterPage() {
 
   return (
     <div className="mx-auto flex min-h-[calc(100vh-3.5rem)] max-w-md items-center px-4 py-12">
-      <div className="w-full rounded-xl border border-neutral-200 bg-white p-6 shadow-xs sm:p-8 dark:border-neutral-800 dark:bg-neutral-900">
+      <div className="w-full rounded-xl border border-neutral-200 bg-white p-6 shadow-xs sm:p-8 dark:border-slate-800 dark:bg-[#181b22]">
         <div className="mb-6">
           <h1 className="text-2xl font-bold tracking-tight text-neutral-900 dark:text-neutral-100">
             Create your account

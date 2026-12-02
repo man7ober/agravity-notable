@@ -24,9 +24,9 @@ export default async function PublicNotePage({ params }: PublicNotePageProps) {
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
-      <div className="rounded-xl border border-neutral-200/80 bg-white p-6 shadow-xs sm:p-10 dark:border-neutral-800 dark:bg-neutral-900">
-        <header className="mb-8 border-b border-neutral-100 pb-6 dark:border-neutral-800">
-          <h1 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-neutral-50">
+      <div className="rounded-xl border border-neutral-200/80 bg-white p-6 shadow-xs sm:p-10 dark:border-slate-800 dark:bg-[#181b22]">
+        <header className="mb-8 border-b border-neutral-100 pb-6 dark:border-slate-800">
+          <h1 className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-slate-50">
             {note.title || "Untitled note"}
           </h1>
         </header>

@@ -67,7 +67,7 @@ export function DeleteNoteButton({ noteId }: DeleteNoteButtonProps) {
     <button
       type="button"
       onClick={() => setConfirming(true)}
-      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-sm font-medium text-red-600 transition-colors hover:border-red-200 hover:bg-red-50 dark:border-neutral-800 dark:bg-neutral-900 dark:text-red-400 dark:hover:border-red-900/50 dark:hover:bg-red-950/40"
+      className="inline-flex items-center gap-1.5 rounded-lg border border-neutral-200 bg-white px-3 py-1.5 text-sm font-medium text-red-600 transition-colors hover:border-red-200 hover:bg-red-50 dark:border-slate-700/80 dark:bg-[#181b22] dark:text-red-400 dark:hover:border-red-900/50 dark:hover:bg-red-950/40"
     >
       <Trash2 className="h-4 w-4" />
       <span>Delete</span>
