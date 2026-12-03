@@ -2,6 +2,8 @@
 
 A rich-text note-taking web app with authentication and public note sharing.
 
+![App Preview](app-preview.png)
+
 ## Tech Stack
 
 - **Framework:** Next.js (App Router) & TypeScript
