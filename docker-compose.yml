@@ -1,0 +1,15 @@
+services:
+  notable:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      BETTER_AUTH_SECRET: notable-dev-secret-change-in-production-32chars
+      BETTER_AUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+    volumes:
+      - notable_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  notable_data:

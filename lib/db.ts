@@ -85,6 +85,7 @@ export function getDb(): Database {
   if (!globalForDb.__notableDb) {
     mkdirSync(path.dirname(DB_PATH), { recursive: true });
     const db = new Database(DB_PATH, { create: true });
+    db.exec("PRAGMA busy_timeout = 5000;");
     db.exec("PRAGMA journal_mode = WAL;");
     db.exec("PRAGMA foreign_keys = ON;");
     initSchema(db);
